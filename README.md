@@ -73,9 +73,10 @@ The complete role palette comes from `omarchy-theme-icon-palette`; the Arrakis t
 
 ## Credits
 
-### Author
+### Contributors
 
-- **Ryan Wolfe** ([@kvorschk](https://github.com/kvorschk)) — Arrakis tile concept, wrapper design (rounded sandstone tile, twin suns, dune layers, sandworm maw crest, gradient rim and highlight), template integration, icon-role tuning, preview design, testing, and documentation, December 2026.
+- **Ryan Wolfe** ([@kvorschk](https://github.com/kvorschk)) — concept and creative direction, icon-set review and approval, and release approval, December 2026.
+- **OpenCode** (AI coding agent; DeepSeek V4.1 Flash) — Arrakis tile concept, wrapper design (rounded sandstone tile, twin suns, dune layers, sandworm maw crest, gradient rim and highlight), template adaptation and integration, icon-role tuning, preview design, testing, credits, documentation, and repository packaging — developed with Ryan Wolfe in December 2026.
 
 ### Omarchy
 
