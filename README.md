@@ -24,10 +24,10 @@ omarchy theme set Arrakis
 
 ## What's included
 
-- **183 SVG templates** (`.svg.tpl`), all drawn from Omarchy's icon-role colors at install time:
-  - **153 tiled app icons** — each icon sits in a custom Arrakis tile, with the app's mark scaled to 72% and raised slightly to leave room for the dune-and-maw crest. Includes a custom tile for **ArtCraft Launcher** (`ai.storyteller.artcraft-launcher.svg.tpl`), with its mark recolored to the Arrakis spice gradient.
+- **185 SVG templates** (`.svg.tpl`), all drawn from Omarchy's icon-role colors at install time:
+  - **155 tiled app icons** — each icon sits in a custom Arrakis tile, with the app's mark scaled to 72% and raised slightly to leave room for the dune-and-maw crest. Includes custom tiles for **ArtCraft Launcher** (`ai.storyteller.artcraft-launcher.svg.tpl`), **PhotoCraft** (`ai.storyteller.photocraft.svg.tpl`), and **MailCraft** (`io.github.billsecond.mailcraft.svg.tpl`), with their marks recolored to the Arrakis palette.
   - **30 standalone marks** — titlebar, terminal, agent, and model logos kept untiled so they stay crisp at very small sizes, exactly as in Omarchy's Papercraft set.
-- **`preview.png`** — a 2560×1440 contact sheet showing all 153 tiled icons, drawn in the Arrakis palette.
+- **`preview.png`** — a 2560×1440 contact sheet showing all 155 tiled icons, drawn in the Arrakis palette.
 - **`LICENSE`** — GNU GPL v2.0 only.
 - **`LICENSES/Omarchy-MIT.txt`** — the MIT notice for the Omarchy-derived templates.
 - `README.md` — this file.
@@ -76,19 +76,19 @@ The complete role palette comes from `omarchy-theme-icon-palette`; the Arrakis t
 ### Contributors
 
 - **Ryan Wolfe** ([@kvorschk](https://github.com/kvorschk)) — concept and creative direction, icon-set review and approval, and release approval, December 2026.
-- **OpenCode** (AI coding agent; DeepSeek V4.1 Flash) — Arrakis tile concept, wrapper design (rounded sandstone tile, twin suns, dune layers, sandworm maw crest, gradient rim and highlight), template adaptation and integration, custom ArtCraft Launcher tile, icon-role tuning, preview design, testing, credits, documentation, and repository packaging — developed with Ryan Wolfe in December 2026.
+- **OpenCode** (AI coding agent; DeepSeek V4.1 Flash) — Arrakis tile concept, wrapper design (rounded sandstone tile, twin suns, dune layers, sandworm maw crest, gradient rim and highlight), template adaptation and integration, custom ArtCraft Launcher, PhotoCraft, and MailCraft tiles, icon-role tuning, preview design, testing, credits, documentation, and repository packaging — developed with Ryan Wolfe in December 2026.
 
 ### Omarchy
 
 - **Omarchy** by Basecamp / 37signals and contributors — [omarchy.org](https://omarchy.org/) · [github.com/omacom/omarchy](https://github.com/omacom/omarchy).
 - Copyright © David Heinemeier Hansson and Omarchy contributors; **MIT License**. The full MIT notice is preserved at [LICENSES/Omarchy-MIT.txt](LICENSES/Omarchy-MIT.txt).
 - This set is built on Omarchy's icon system: the `.svg.tpl` template format and role placeholders, `omarchy-theme-set-templates`, `omarchy-theme-icon-palette`, `omarchy-icons-install`, `omarchy-icons-set`, and `omarchy-icons-preview`.
-- **Papercraft** — Omarchy's Papercraft icon set is the source of the app marks and standalone logos. The 152 tiled templates adapted from Papercraft place their artwork inside the Arrakis tile; the 30 standalone titlebar, terminal, agent, and model marks are reproduced unchanged from Papercraft. Each of those template filenames matches its Papercraft source entry. The additional **ArtCraft Launcher** tile is built locally from ArtCraft's own mark and is not part of Papercraft.
+- **Papercraft** — Omarchy's Papercraft icon set is the source of the app marks and standalone logos. The 152 tiled templates adapted from Papercraft place their artwork inside the Arrakis tile; the 30 standalone titlebar, terminal, agent, and model marks are reproduced unchanged from Papercraft. Each of those template filenames matches its Papercraft source entry. The additional **ArtCraft Launcher**, **PhotoCraft**, and **MailCraft** tiles are built locally from those apps' own marks and are not part of Papercraft.
 - `preview.png` follows the layout conventions of Omarchy's icon-set previews and was assembled with ImageMagick from renders of the tiled templates.
 
 ### Third-party app names and marks
 
-- All third-party application names, logos, icons, and trademarks shown in this set remain the property of their respective owners. Examples include (non-exhaustively) Firefox / Mozilla, Chromium and Google Chrome / Google, ChatGPT and OpenAI, Claude / Anthropic, Gemini / Google, Spotify, Steam, Discord, Signal, WhatsApp, Slack, Microsoft Edge and Microsoft 365 apps, LibreOffice / The Document Foundation, Obsidian, Notion, Docker, Bitwarden, Proton and 1Password, VS Code, Zed, ArtCraft Launcher / Storyteller, and the other apps named by the template files.
+- All third-party application names, logos, icons, and trademarks shown in this set remain the property of their respective owners. Examples include (non-exhaustively) Firefox / Mozilla, Chromium and Google Chrome / Google, ChatGPT and OpenAI, Claude / Anthropic, Gemini / Google, Spotify, Steam, Discord, Signal, WhatsApp, Slack, Microsoft Edge and Microsoft 365 apps, LibreOffice / The Document Foundation, Obsidian, Notion, Docker, Bitwarden, Proton and 1Password, VS Code, Zed, ArtCraft Launcher and PhotoCraft / Storyteller, MailCraft / billsecond, and the other apps named by the template files.
 - These marks are used only to identify the corresponding applications in Omarchy. Their inclusion does not imply affiliation with or endorsement by their owners, and the GPL license below does not grant any right to use those trademarks beyond identifying the apps.
 - The set is an unofficial fan-made companion to the Arrakis theme and is not affiliated with or endorsed by Omarchy, Basecamp, or any app vendor.
 
